@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d10">
+  <title>HAIZENIME — Anime for your next binge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span>H</span>AIZENIME</a>
+    <nav><a class="active" href="#home">Home</a><a href="#catalog">Anime</a><a href="#watchlist">Watchlist</a></nav>
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari anime..." aria-label="Cari anime"></label>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR PERSONAL ANIME HUB</p>
+        <h1>Find your next<br><em>favorite story.</em></h1>
+        <p class="hero-desc">Temukan anime, simpan daftar tontonan, dan lanjutkan episode favoritmu.</p>
+        <div class="hero-actions"><a class="btn primary" href="#catalog">Jelajahi anime</a><a class="btn ghost" href="#watchlist">Watchlist →</a></div>
+      </div>
+      <div class="hero-tag">HAIZENIME <span>•</span> PERSONAL COLLECTION</div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="section-heading"><div><p class="eyebrow">DISCOVER</p><h2>Anime collection</h2></div><span id="resultCount" class="muted"></span></div>
+      <div class="filters" id="filters">
+        <button class="chip selected" data-genre="All">All</button>
+        <button class="chip" data-genre="Romance">Romance</button>
+        <button class="chip" data-genre="Action">Action</button>
+        <button class="chip" data-genre="Drama">Drama</button>
+        <button class="chip" data-genre="Comedy">Comedy</button>
+      </div>
+      <div class="anime-grid" id="animeGrid"></div>
+    </section>
+
+    <section class="section watchlist-section" id="watchlist">
+      <div class="section-heading"><div><p class="eyebrow">SAVED FOR LATER</p><h2>Your watchlist</h2></div></div>
+      <div class="anime-grid" id="watchlistGrid"></div>
+      <p id="emptyWatchlist" class="empty">Belum ada anime tersimpan. Tekan ikon ♡ pada kartu anime.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand small" href="#"><span>H</span>AIZENIME</a><p>Personal anime catalog · 2026</p><p class="fine">Gunakan hanya sumber video dan materi yang kamu punya hak untuk gunakan.</p></footer>
+
+  <dialog id="animeDialog">
+    <button class="dialog-close" id="closeDialog" aria-label="Tutup">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
